@@ -1,0 +1,15 @@
+venv/
+.env
+__pycache__/
+*.pyc
+*.pkl
+*.pt
+*.bin
+*.safetensors
+*.log
+.DS_Store
+qdrant_storage/
+
+# dataset
+data/
+pdfs/
